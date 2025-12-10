@@ -1,4 +1,6 @@
-<!doctype html>
+git add presentation/index.html presentation/README.md
+git commit -m "Publish presentation"
+git push origin main<!doctype html>
 <html lang="zh-CN">
 <head>
     <meta charset="utf-8">
@@ -10,16 +12,25 @@
     <link rel="stylesheet" href="../milvus/styles/dify-theme.css" id="theme">
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github.min.css">
+        <style>
+            /* Fixed logo overlay shown on every slide */
+            .site-logo{position:fixed;top:18px;left:18px;z-index:9999;background:rgba(255,255,255,0.96);padding:6px 8px;border-radius:8px;box-shadow:0 6px 18px rgba(2,6,23,0.08)}
+            .site-logo img{display:block;height:36px;width:auto}
+            @media (max-width:700px){.site-logo{top:12px;left:12px;padding:4px}.site-logo img{height:30px}}
+        </style>
 </head>
 
 <body>
+    <div class="site-logo" aria-hidden="true">
+        <img src="../assets/logo.svg" alt="Dify Logo">
+    </div>
     <div class="reveal">
         <div class="slides">
 
-            <section data-background-color="#0033ff" class="text-white">
+            <section data-background-color="#e0e7ff" class="text-white">
                 <img src="../assets/logo.svg" alt="Dify Logo" style="height: 100px; border:none; background:none; box-shadow:none; margin-bottom: 2rem;">
-                <h1 style="color: white; font-size: 2.5em;">一家百人公司支撑起的全球化业务</h1>
-                <p class="opacity-80 text-xl mt-4">拥抱 AI，重塑组织，对抗熵增</p>
+                <h1 style="color: rgba(255,255,255,0.98); font-size: 2.5em;">一家百人公司支撑起的全球化业务</h1>
+                <p class="opacity-80 text-xl mt-4" style="color: rgba(255,255,255,0.9)">拥抱 AI，重塑组织，对抗熵增</p>
             </section>
 
             <section>
